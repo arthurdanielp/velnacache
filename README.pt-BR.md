@@ -9,6 +9,10 @@
 
 VelnaCache guarda resultados reutilizáveis na memória da JVM. Evite repetir consultas ou cálculos, limite o número de entradas e defina por quanto tempo cada valor pode ser usado. A biblioteca é segura para acesso concorrente e não tem dependências de execução.
 
+## VelnaCache Server
+
+Para acessar o cache via HTTP a partir de Java ou outras linguagens, use o [VelnaCache Server](https://github.com/arthurdanielp/velnacache-server). Ele usa esta biblioteca para armazenar JSON em memória e inclui imagem Docker e Swagger UI.
+
 ## Instalação local
 
 Use um JDK 17 ou superior e configure `JAVA_HOME`. O Maven Wrapper baixa o Maven na primeira execução. No PowerShell, substitua `./mvnw` por `.\mvnw.cmd`. Com Maven instalado, use `mvn install` na raiz do projeto. A versão 0.1.0 ainda não foi publicada no Maven Central.

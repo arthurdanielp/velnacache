@@ -9,6 +9,10 @@
 
 VelnaCache keeps reusable results in one JVM. Avoid repeated lookups or computations, bound the number of entries and control how long each value remains usable. The library is thread-safe and has no runtime dependencies.
 
+## VelnaCache Server
+
+For HTTP access from Java or other languages, run [VelnaCache Server](https://github.com/arthurdanielp/velnacache-server). It uses this library to store JSON in memory and includes a Docker image and Swagger UI.
+
 ## Local installation
 
 Set `JAVA_HOME` to a JDK 17 or later. The Maven Wrapper downloads Maven on first use. In PowerShell replace `./mvnw` with `.\mvnw.cmd`. With Maven installed, run `mvn install` from the project root. Version 0.1.0 has not been published to Maven Central.
